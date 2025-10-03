@@ -1,0 +1,39 @@
+# Configuration template pour la version publique
+# Copiez ce fichier vers config.toml et personnalisez
+
+[app]
+title = "Dashboard Différents - Demo"
+version = "1.0.0-public"
+author = "Brice96940"
+
+[demo]
+# Paramètres pour la version de démonstration
+max_rows_display = 100
+max_file_size_mb = 10
+allowed_file_types = ["csv", "xlsx", "xls"]
+
+[ui]
+# Interface utilisateur
+primary_color = "#FF6B35"
+secondary_color = "#004E89"
+show_footer = true
+show_sidebar = true
+
+[features]
+# Fonctionnalités activées dans la version publique
+enable_file_upload = true
+enable_basic_charts = true
+enable_data_export = false  # Premium feature
+enable_advanced_analytics = false  # Premium feature
+
+[limits]
+# Limitations de la version démo
+max_records = 1000
+max_charts = 5
+session_timeout_minutes = 30
+
+[contact]
+# Informations de contact pour la version complète
+email = "contact@domain.com"
+website = "https://github.com/Brice96940"
+support_email = "support@domain.com"

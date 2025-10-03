@@ -1,0 +1,29 @@
+# Requirements pour la version publique
+# Dashboard-Différents-Leaders Public Release
+# © 2025 Brice96940. Tous droits réservés.
+
+# Core Streamlit
+streamlit>=1.50.0
+pandas>=2.3.0
+numpy>=2.3.0
+plotly>=6.3.0
+
+# Interface et visualisation
+altair>=5.5.0
+matplotlib>=3.7.0
+
+# Traitement de données
+openpyxl>=3.1.5
+xlsxwriter>=3.2.9
+
+# Import et export basique
+requests>=2.32.0
+Pillow>=11.3.0
+
+# Configuration
+toml>=0.10.0
+python-dotenv>=1.0.0
+
+# Utilitaires
+jsonschema>=4.25.0
+watchdog>=6.0.0
